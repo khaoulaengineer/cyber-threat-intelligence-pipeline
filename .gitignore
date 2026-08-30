@@ -1,0 +1,21 @@
+# Environnements
+venv/
+__pycache__/
+*.pyc
+
+# Variables d'environnement — NE JAMAIS COMMITER (clé API + mot de passe DB)
+.env
+
+# Airflow
+airflow/logs/
+airflow/plugins/__pycache__/
+airflow/dags/__pycache__/
+airflow/.env
+
+# Données
+data/raw/*.csv
+data/processed/*.csv
+*.csv
+
+# OS
+.DS_Store
